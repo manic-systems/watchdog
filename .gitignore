@@ -1,5 +1,5 @@
 *
-!.envrc
+!.cade
 !.gitignore
 !.rustfmt.toml
 !.taplo.toml
